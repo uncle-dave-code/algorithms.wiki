@@ -10,3 +10,10 @@
   * Worst : O(n*n)
 * Sorting in place : Yes
 
+### Selection Sort
+
+* The selection sort algorithm sorts an array by repeatedly finding the minimum element (ascending order).
+Is an in-place algorithm that divides the array into two parts, the sorted part on the left and the unsorted part on the right.
+* Time Complexity : O(n)
+* Sorting in place : Yes
+
