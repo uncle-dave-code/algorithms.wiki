@@ -17,3 +17,11 @@ Is an in-place algorithm that divides the array into two parts, the sorted part 
 * Time Complexity : O(n)
 * Sorting in place : Yes
 
+### Insertion Sort
+
+* The insertion sort algorithm, insert each element into its proper place in the sorted array.
+* Time Complexity
+  * Best : O(n)
+  * Worst : O(n*n)
+* Sorting in place : Yes
+
