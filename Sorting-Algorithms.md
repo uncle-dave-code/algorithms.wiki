@@ -1,4 +1,4 @@
-# Popular Algorithms in Java
+# Popular Sorting Algorithms
 
 ## Sorting
 
