@@ -25,6 +25,8 @@ Is an in-place algorithm that divides the array into two parts, the sorted part 
   * Worst : O(n*n)
 * Sorting in place : Yes
 
+### Merge Sort
+
 * Merge Sort is a Divide and Conquer algorithm. It divides the input array into two halves, calls itself for the two halves, and then it merges the two sorted halves.
 * Time Complexity : O(n*log(n))
 * Sorting in place : No
